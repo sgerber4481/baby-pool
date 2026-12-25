@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>The Baby Pool</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍊</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#1d3247;--soft:#526779;--paper:#fff;--bg:#eaf5f8;--line:#c9d7e0;--blue:#4b9cc9;--pink:#f2795a;--deep:#1f5f86;--rose:#b03a20;--hand:Kalam,"Bradley Hand","Segoe Print",cursive}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Figtree,system-ui,sans-serif}
+.scene{display:block;width:100%;height:max(220px,20vw)}
+.fly{animation:bob 5s ease-in-out infinite}.sway{transform-box:fill-box;transform-origin:50% 0;animation:sway 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(7px)}}@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){.fly,.sway{animation:none}}
+.boy{display:inline-block;background:#1f5f86;color:#fff;font:700 1.15rem/1.2 var(--hand);padding:8px 16px 5px;border-radius:99px;margin:0 0 12px}
+main{max-width:920px;margin:0 auto;padding:28px 16px 60px}
+h1{font-size:clamp(2.1rem,9vw,3.6rem);line-height:1.05;font-weight:800;letter-spacing:-.025em;margin:0 0 10px;text-wrap:balance;overflow-wrap:anywhere}
+h2{font-size:1.5rem;font-weight:800;letter-spacing:-.01em;margin:0 0 14px}
+p{margin:0 0 12px;max-width:60ch}
+.soft{color:var(--soft)}
+section{margin-top:36px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.card>header{padding:12px 16px 8px;border-bottom:3px double var(--pink);display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.card>header b{font:700 1.45rem/1.2 var(--hand);overflow-wrap:anywhere;min-width:0}
+.facts{display:grid;grid-template-columns:1fr 1fr;margin:0}
+.facts div{padding:8px 16px;border-bottom:1px solid var(--line)}
+.facts div:nth-child(odd){border-right:1px solid var(--line)}
+.facts dt{font-size:.8rem;color:var(--soft)}
+.facts dd{margin:0;font:400 1.2rem/1.3 var(--hand)}
+.wager{padding:10px 16px;margin:0;font-size:.95rem;overflow-wrap:anywhere}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;align-items:start}
+.mine{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
+form.card{padding:20px 16px;max-width:560px}
+label,legend{font-weight:600;display:block;margin-bottom:4px;padding:0}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{margin-bottom:16px;min-width:0}
+input{width:100%;min-width:0;min-height:48px;padding:8px 12px;border:1px solid #8299a9;border-radius:8px;background:#fff;color:var(--ink);font:inherit;-webkit-appearance:none;appearance:none}
+.unit{display:flex;align-items:center;gap:8px}
+button{min-height:48px;padding:10px 20px;border:0;border-radius:8px;background:var(--deep);color:#fff;font:600 1rem Figtree,system-ui,sans-serif;cursor:pointer}
+button.plain{background:#fff;color:var(--deep);border:1px solid var(--deep)}
+button.link{background:none;color:var(--deep);text-decoration:underline;padding:4px;min-height:44px;margin:-8px 0}
+button:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.msg{min-height:1.5em;margin:10px 0 0;font-weight:600}.bad{color:var(--rose)}
+.notice{background:#fff;border:1px solid var(--pink);border-radius:8px;padding:10px 14px;max-width:none}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.9rem}td{overflow-wrap:anywhere}.n{text-align:right;font-variant-numeric:tabular-nums}
+.champ{font:700 clamp(1.8rem,8vw,2.8rem)/1.2 var(--hand);color:var(--rose);margin:0 0 6px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<svg class="scene" viewBox="0 0 1200 240" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A pelican carrying a baby in a blue bundle over a Florida beach at sunset">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd0ea"/><stop offset=".6" stop-color="#d5ecee"/><stop offset="1" stop-color="#ffd2a8"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h1200v170H0z"/>
+<circle cx="655" cy="164" r="44" fill="#ff9d5c"/>
+<g fill="#fff" opacity=".85"><path d="M690 52h74a12 12 0 0 0-6-23 20 20 0 0 0-37-5 15 15 0 0 0-25 9 10 10 0 0 0-6 19z"/><path d="M200 70h90a13 13 0 0 0-7-25 24 24 0 0 0-44-5 17 17 0 0 0-30 10 11 11 0 0 0-9 20zM930 60h80a12 12 0 0 0-6-23 22 22 0 0 0-40-5 15 15 0 0 0-27 9 10 10 0 0 0-7 19z"/></g>
+<path fill="#2f8fbf" d="M0 162h1200v50H0z"/>
+<path fill="#ffc48f" opacity=".75" d="M618 168h74v4h-74zM628 178h54v4h-54zM638 188h34v3h-34z"/>
+<g fill="none" stroke="#7cc3df" stroke-width="3" stroke-linecap="round"><path d="M430 180q8-6 16 0t16 0M730 184q8-6 16 0t16 0M250 182q8-6 16 0t16 0M960 180q8-6 16 0t16 0M1090 190q8-6 16 0t16 0M90 186q8-6 16 0t16 0"/></g>
+<g transform="translate(300 170)"><path d="M-26 0h56l-10 13h-38z" fill="#fff"/><path d="M0-4v-52l28 48z" fill="#f2795a"/><path d="M-4-4v-42l-20 38z" fill="#fff"/></g>
+<path fill="#bfe6ee" d="M0 206q60-10 120 0t120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0v20H0z"/>
+<path fill="#f6deb0" d="M0 214q60-10 120 0t120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0v26H0z"/>
+<g transform="translate(905 212)"><path d="M-15 0l5-104h20l5 104z" fill="#fff"/><path d="M-10.900-85h21.800l1.100 22h-24zM-13-41h26l1.100 22h-28.200z" fill="#2f8fbf"/><path d="M-9-122H9v18H-9z" fill="#ffd36b"/><path d="M-13-122L0-137l13 15z" fill="#1d3247"/><path d="M-14-106h28v5h-28z" fill="#1d3247"/></g>
+<g transform="translate(752 222) scale(-1.05 1.05)"><path d="M-5 0Q4-62 20-112l7 3Q14-60 8 0z" fill="#8a5a3c"/><g transform="translate(23 -112)"><path d="M0 0Q34 -22 62 14Q32 -6 0 0z" fill="#1c7466"/><path d="M0 0Q-34 -22 -62 14Q-32 -6 0 0z" fill="#1c7466"/><path d="M0 0Q27 -10 50 38Q26 6 0 0z" fill="#165e55"/><path d="M0 0Q-27 -10 -50 38Q-26 6 0 0z" fill="#165e55"/><path d="M0 0Q26 -44 46 -26Q24 -28 0 0z" fill="#2b9080"/><path d="M0 0Q-26 -44 -46 -26Q-24 -28 0 0z" fill="#2b9080"/><circle cx="-5" cy="5" r="6" fill="#6b4229"/><circle cx="6" cy="6" r="6" fill="#7d5034"/></g></g><g transform="translate(150 226) scale(1.25 1.25)"><path d="M-5 0Q4-62 20-112l7 3Q14-60 8 0z" fill="#8a5a3c"/><g transform="translate(23 -112)"><path d="M0 0Q34 -22 62 14Q32 -6 0 0z" fill="#1c7466"/><path d="M0 0Q-34 -22 -62 14Q-32 -6 0 0z" fill="#1c7466"/><path d="M0 0Q27 -10 50 38Q26 6 0 0z" fill="#165e55"/><path d="M0 0Q-27 -10 -50 38Q-26 6 0 0z" fill="#165e55"/><path d="M0 0Q26 -44 46 -26Q24 -28 0 0z" fill="#2b9080"/><path d="M0 0Q-26 -44 -46 -26Q-24 -28 0 0z" fill="#2b9080"/><circle cx="-5" cy="5" r="6" fill="#6b4229"/><circle cx="6" cy="6" r="6" fill="#7d5034"/></g></g><g transform="translate(200 226) scale(0.9 0.9)"><path d="M-5 0Q4-62 20-112l7 3Q14-60 8 0z" fill="#8a5a3c"/><g transform="translate(23 -112)"><path d="M0 0Q34 -22 62 14Q32 -6 0 0z" fill="#1c7466"/><path d="M0 0Q-34 -22 -62 14Q-32 -6 0 0z" fill="#1c7466"/><path d="M0 0Q27 -10 50 38Q26 6 0 0z" fill="#165e55"/><path d="M0 0Q-27 -10 -50 38Q-26 6 0 0z" fill="#165e55"/><path d="M0 0Q26 -44 46 -26Q24 -28 0 0z" fill="#2b9080"/><path d="M0 0Q-26 -44 -46 -26Q-24 -28 0 0z" fill="#2b9080"/><circle cx="-5" cy="5" r="6" fill="#6b4229"/><circle cx="6" cy="6" r="6" fill="#7d5034"/></g></g><g transform="translate(1060 226) scale(-1.2 1.2)"><path d="M-5 0Q4-62 20-112l7 3Q14-60 8 0z" fill="#8a5a3c"/><g transform="translate(23 -112)"><path d="M0 0Q34 -22 62 14Q32 -6 0 0z" fill="#1c7466"/><path d="M0 0Q-34 -22 -62 14Q-32 -6 0 0z" fill="#1c7466"/><path d="M0 0Q27 -10 50 38Q26 6 0 0z" fill="#165e55"/><path d="M0 0Q-27 -10 -50 38Q-26 6 0 0z" fill="#165e55"/><path d="M0 0Q26 -44 46 -26Q24 -28 0 0z" fill="#2b9080"/><path d="M0 0Q-26 -44 -46 -26Q-24 -28 0 0z" fill="#2b9080"/><circle cx="-5" cy="5" r="6" fill="#6b4229"/><circle cx="6" cy="6" r="6" fill="#7d5034"/></g></g>
+<g transform="translate(462 226)"><path d="M0 0c4-12 16-18 30-18h26c5-9 15-9 18 0l34 7c5 1 5 10 0 11z" fill="#4d9a5b"/><path d="M4 0Q-26 2-46-7-24 1 6-13z" fill="#4d9a5b"/><path d="M18-16l5-7 5 6 5-7 5 6 5-6 5 6z" fill="#397a47"/><circle cx="65" cy="-18" r="4.500" fill="#fff"/><circle cx="66.500" cy="-18" r="2.200" fill="#1d3247"/><path d="M70-4h34" stroke="#2b5f37" stroke-width="2" stroke-linecap="round"/><path d="M80-4l3 4 3-4zM92-4l3 4 3-4z" fill="#fff"/></g>
+<g class="fly"><g transform="translate(522 86) scale(.9)">
+<path d="M-50 8l-24-7 3 13-7 7 30 0z" fill="#7b6a5c"/>
+<path d="M6-4C-6-34-30-54-62-60c6 10 8 14 6 20 8 0 10 4 9 10 9 0 12 4 11 10 8 1 12 5 12 12z" fill="#6b5b4f"/>
+<path d="M-56 12C-40-10 0-16 28-4c12 6 10 20-4 25-28 9-64 6-80-9z" fill="#9a8878"/>
+<path d="M14 2C30 6 40-2 38-14 36-28 46-38 58-34c12 4 12 18 2 24-8 5-10 12-12 18-4 12-20 16-32 10z" fill="#fff7e6"/>
+<path d="M46-33c4-8 18-8 22 2-8-3-14-3-22-2z" fill="#f3c64f"/>
+<path d="M64-24L128-8l-64-3z" fill="#f2a03d"/><path d="M62-12L126-7C108 10 76 12 62-12z" fill="#f2795a"/>
+<circle cx="59" cy="-24" r="2.800" fill="#1d3247"/>
+<path d="M-4 0C-10-32-2-60 22-82c0 12 2 16 8 20-6 5-6 10-2 15-6 4-7 9-3 15-6 4-6 12-4 26z" fill="#7b6a5c"/>
+<g class="sway"><path d="M124-10L98 40h52z" fill="#5fb1da"/><path d="M116-12l10 5 9-7-3 12h-10z" fill="#2f7fae"/><path d="M92 46c0-16 14-22 32-22s32 6 32 22c0 18-14 28-32 28S92 64 92 46z" fill="#5fb1da"/><path d="M96 60c16 8 40 8 56 0-5 9-16 14-28 14s-23-5-28-14z" fill="#3f93c2"/><circle cx="124" cy="42" r="14" fill="#f0bf98"/><path d="M110 40c2-14 26-14 28 0-8-5-20-5-28 0z" fill="#fff"/><path d="M117 44q2 2 4 0M127 44q2 2 4 0M121 50q3 3 6 0" fill="none" stroke="#1d3247" stroke-width="1.600" stroke-linecap="round"/></g>
+</g></g></svg>
+<main>
+  <p id="preview" class="notice" hidden>Preview with made-up bets. Nothing here is saved.</p>
+  <p class="boy">It’s a boy!</p>
+  <h1 id="title">The Baby Pool</h1>
+  <p id="lede">Guess his birthday, the time, his weight and his length.</p>
+  <p id="note" hidden></p>
+  <p id="problem" class="notice" role="status" hidden></p>
+
+  <section id="gate" hidden>
+    <form class="card" id="gateForm">
+      <div class="field"><label for="code">Family passcode</label><input id="code" autocomplete="off" autocapitalize="none" spellcheck="false" required></div>
+      <button>Open the pool</button><p class="msg bad" id="gateMsg" role="alert"></p>
+    </form>
+  </section>
+
+  <div id="pool" hidden>
+    <section id="results" hidden></section>
+    <section id="betting">
+      <h2 id="formTitle">Place your bet</h2>
+      <form class="card" id="betForm">
+        <div class="field"><label for="name">Your name</label><input id="name" maxlength="40" autocomplete="name" required></div>
+        <div class="row">
+          <div class="field"><label for="date">Birth date</label><input id="date" type="date" required></div>
+          <div class="field"><label for="time">Time in Florida</label><input id="time" type="time" required></div>
+        </div>
+        <fieldset class="field"><legend>Weight</legend><div class="row">
+          <div class="unit"><input id="lb" type="number" inputmode="numeric" min="1" max="15" step="1" aria-label="Pounds" required><span>lb</span></div>
+          <div class="unit"><input id="oz" type="number" inputmode="numeric" min="0" max="15" step="1" aria-label="Ounces" required><span>oz</span></div>
+        </div></fieldset>
+        <div class="field"><label for="len">Length</label><div class="unit"><input id="len" type="number" inputmode="decimal" min="10" max="28" step="0.25" required><span>inches</span></div></div>
+        <div class="field"><label for="wager">What are you wagering? <span class="soft" style="font-weight:400">(optional, no money)</span></label><input id="wager" maxlength="140" placeholder="A crate of Florida oranges"></div>
+        <div class="actions"><button id="save">Place bet</button><button type="button" class="plain" id="cancel" hidden>Cancel changes</button></div>
+        <p class="msg" id="betMsg" role="status"></p>
+      </form>
+    </section>
+    <section><h2 id="boardTitle">The bets</h2><p id="avg" class="soft"></p><div class="board" id="board"></div></section>
+    <section><h2>How winning works</h2>
+      <p>The closest guess wins each category, whether it is over or under. In each one, the closest guess earns 5 points, second 3 and third 1. Ties earn the same points. The most points wins the pool, and if that ties, the closest day and time decides it.</p>
+      <div class="actions"><button class="plain" id="share">Invite the family</button></div><p class="msg" id="shareMsg" role="status"></p>
+    </section>
+  </div>
+</main>
+<script src="config.js"></script>
+<script>
+(function(){
+'use strict';
+var $=function(id){return document.getElementById(id)};
+var url=((window.POOL_CONFIG||{}).sheetUrl||'').trim(), preview=!url;
+var mem={};
+function load(k){try{return localStorage.getItem('babypool.'+k)||mem[k]||''}catch(e){return mem[k]||''}}
+function store(k,v){mem[k]=v;try{localStorage.setItem('babypool.'+k,v)}catch(e){}}
+function uid(){var a=new Uint8Array(16);crypto.getRandomValues(a);return Array.from(a,function(x){return('0'+x.toString(16)).slice(-2)}).join('')}
+var key=load('key');if(!key){key=uid();store('key',key)}
+var code='',S=null,betId=uid(),editing=false,busy=false;
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return'&#'+c.charCodeAt(0)+';'})}
+
+/* formatting */
+function day(iso){return Date.parse(iso+'T00:00:00Z')/864e5}
+function fDate(iso,long){return iso?new Date(iso+'T00:00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',weekday:long?'long':undefined,month:long?'long':'short',day:'numeric'}):'–'}
+function mins(t){var p=t.split(':');return p[0]*60+ +p[1]}
+function fTime(t){if(!t)return'–';var p=t.split(':'),h=+p[0];return(h%12||12)+':'+p[1]+(h<12?' AM':' PM')}
+function ounces(b){return b.lb==null?null:b.lb*16+(b.oz||0)}
+function fWt(o){return o==null?'–':Math.floor(o/16)+' lb '+(+(o%16).toFixed(1))+' oz'}
+function fLen(l){return l==null?'–':l+' in'}
+function plural(n,w){return n+' '+w+(n===1?'':'s')}
+
+/* scoring */
+var CATS=[
+ {name:'Birth date',val:function(b){return b.date?day(b.date):null},diff:function(a,b){return Math.abs(a-b)},show:function(b){return fDate(b.date)},off:function(d){return plural(d,'day')+' off'}},
+ {name:'Time',val:function(b){return b.time?mins(b.time):null},diff:function(a,b){var d=Math.abs(a-b);return Math.min(d,1440-d)},show:function(b){return fTime(b.time)},off:function(d){var h=Math.floor(d/60),m=d%60;return[h?h+' hr':'',m||!h?m+' min':''].join(' ').trim()+' off'}},
+ {name:'Weight',val:ounces,diff:function(a,b){return Math.abs(a-b)},show:function(b){return fWt(ounces(b))},off:function(d){return(d>=16?fWt(d):+d.toFixed(1)+' oz')+' off'}},
+ {name:'Length',val:function(b){return b.len},diff:function(a,b){return Math.abs(a-b)},show:function(b){return fLen(b.len)},off:function(d){return +d.toFixed(2)+' in off'}}];
+function score(bets,actual){
+  var rows=bets.map(function(b){return{b:b,pts:0,tie:1e9}}),wins=[];
+  CATS.forEach(function(c){
+    var t=c.val(actual);if(t==null){wins.push(null);return}
+    var list=rows.filter(function(r){return c.val(r.b)!=null}).map(function(r){return{r:r,d:c.diff(c.val(r.b),t)}});
+    list.forEach(function(x){var place=list.filter(function(y){return y.d<x.d-1e-9}).length;x.place=place;x.r.pts+=[5,3,1][place]||0});
+    wins.push(list.filter(function(x){return x.place===0}));
+  });
+  rows.forEach(function(r){if(r.b.date&&r.b.time&&actual.date&&actual.time)r.tie=Math.abs(day(r.b.date)*1440+mins(r.b.time)-day(actual.date)*1440-mins(actual.time))});
+  rows.sort(function(a,b){return b.pts-a.pts||a.tie-b.tie});
+  return{rows:rows,wins:wins,complete:wins.every(Boolean)};
+}
+window.__score=score;
+
+/* server */
+var demo={ok:true,title:'The Baby Pool',due:'2027-03-14',closes:null,note:'',locked:false,actual:null,problems:[],bets:[
+ {name:'Grandma',date:'2027-03-11',time:'04:20',lb:7,oz:9,len:20,wager:'Homemade key lime pie'},
+ {name:'Uncle',date:'2027-03-14',time:'13:05',lb:8,oz:2,len:21,wager:'One night of diaper duty'},
+ {name:'Cousin',date:'2027-03-18',time:'23:45',lb:6,oz:14,len:19.5,wager:''}]};
+function call(action,bet){
+  if(preview){
+    if(bet){var b=Object.assign({},bet,{mine:true}),i=demo.bets.findIndex(function(x){return x.id===b.id});i<0?demo.bets.push(b):demo.bets[i]=b}
+    return Promise.resolve(demo);
+  }
+  return fetch(url,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:action,code:code,key:key,bet:bet})})
+    .then(function(r){return r.json()}).catch(function(){return{ok:false,error:'Could not reach the pool. Check your connection and try again.'}});
+}
+
+/* drawing */
+function card(b){
+  return'<article class="card'+(b.mine?' mine':'')+'"><header><b>'+esc(b.name)+'</b>'+(b.mine&&!S.locked?'<button class="link" data-edit="'+esc(b.id)+'" aria-label="Change the bet for '+esc(b.name)+'">Change</button>':'')+
+  '</header><dl class="facts">'+[['Birth date',fDate(b.date)],['Time',fTime(b.time)],['Weight',fWt(ounces(b))],['Length',fLen(b.len)]].map(function(f){return'<div><dt>'+f[0]+'</dt><dd>'+esc(f[1])+'</dd></div>'}).join('')+'</dl>'+
+  (b.wager?'<p class="wager"><span class="soft">Wagers:</span> '+esc(b.wager)+'</p>':'')+'</article>';
+}
+function names(l){l=l.map(esc);return l.length<2?l.join(''):l.slice(0,-1).join(', ')+' and '+l[l.length-1]}
+function draw(){
+  document.title=S.title;$('title').textContent=S.title;
+  var now=new Date(),today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/864e5;
+  var l='Guess his birthday, the time, his weight and his length.';
+  if(S.actual)l=S.actual.date?'He arrived '+fDate(S.actual.date,true)+(S.actual.time?' at '+fTime(S.actual.time):'')+'.':'He’s here!';
+  else if(S.due){var d=day(S.due)-today;l='He’s due '+fDate(S.due,true)+(d>0?', '+plural(d,'day')+' from now.':d===0?'. That is today!':'. Any time now.')}
+  if(!S.actual&&!S.locked&&S.closes)l+=' Bets close at the end of '+fDate(S.closes,true)+'.';
+  $('lede').textContent=l;
+  $('note').hidden=!S.note;$('note').textContent=S.note;
+  $('problem').hidden=!S.problems.length;$('problem').textContent='Organizer: check these in the Settings tab of the Sheet: '+S.problems.join(', ')+'.';
+  $('gate').hidden=true;$('pool').hidden=false;
+  $('betting').hidden=S.locked;
+  var bets=S.bets.slice().sort(function(a,b){return(a.date+(a.time||'')).localeCompare(b.date+(b.time||''))});
+  $('boardTitle').textContent=bets.length?plural(bets.length,'bet')+(S.locked?', betting closed':' so far'):S.locked?'Betting is closed':'No bets yet';
+  function mean(f){var v=bets.map(f).filter(function(x){return x!=null});return v.length?v.reduce(function(a,b){return a+b},0)/v.length:null}
+  var md=mean(function(b){return day(b.date)}),mo=mean(ounces),ml=mean(function(b){return b.len});
+  $('avg').textContent=bets.length>1&&mo!=null&&ml!=null?'Family average: '+fDate(new Date(Math.round(md)*864e5).toISOString().slice(0,10))+', '+fWt(Math.round(mo))+', '+fLen(+ml.toFixed(1))+'.':bets.length?'':'Yours could be the first.';
+  $('board').innerHTML=bets.map(card).join('');
+  drawResults(bets);
+}
+function drawResults(bets){
+  var el=$('results');el.hidden=!(S.actual&&bets.length);if(el.hidden)return;
+  var r=score(bets,S.actual),top=r.rows[0],champs=r.rows.filter(function(x){return x.pts===top.pts&&x.tie===top.tie}).map(function(x){return x.b.name});
+  el.innerHTML='<h2>'+(r.complete?'And the winner is':'In the lead so far')+'</h2><p class="champ">'+names(champs)+'</p><p>'+plural(top.pts,'point')+(r.complete?'':'. Waiting on the rest of the measurements')+'.</p>'+
+  '<table><thead><tr><th>Category</th><th>Closest</th></tr></thead><tbody>'+CATS.map(function(c,i){var w=r.wins[i];
+    return'<tr><td><b>'+c.name+'</b><br>'+(w?esc(c.show(S.actual)):'Not in yet')+'</td><td>'+(w&&w.length?names(w.map(function(x){return x.r.b.name}))+'<br><span class="soft">'+(w[0].d<1e-9?'Exactly right':c.off(w[0].d))+'</span>':'–')+'</td></tr>'}).join('')+'</tbody></table>'+
+  '<h2 style="margin-top:28px">Points</h2><table><thead><tr><th>Name</th><th>Wagered</th><th class="n">Points</th></tr></thead><tbody>'+r.rows.map(function(x){return'<tr><td>'+esc(x.b.name)+'</td><td>'+esc(x.b.wager||'–')+'</td><td class="n">'+x.pts+'</td></tr>'}).join('')+'</tbody></table>';
+}
+
+/* actions */
+function resetForm(){$('betForm').reset();betId=uid();editing=false;$('formTitle').textContent='Place your bet';$('save').textContent='Place bet';$('cancel').hidden=true}
+function say(t,bad){$('betMsg').textContent=t;$('betMsg').className='msg'+(bad?' bad':'')}
+$('board').addEventListener('click',function(e){
+  var id=e.target.getAttribute('data-edit');if(!id)return;
+  var b=S.bets.find(function(x){return x.id===id});if(!b)return;
+  betId=id;editing=true;['name','date','time','lb','oz','len','wager'].forEach(function(k){$(k).value=b[k]==null?'':b[k]});
+  $('formTitle').textContent='Change your bet';$('save').textContent='Save changes';$('cancel').hidden=false;say('');
+  $('betting').scrollIntoView();$('name').focus({preventScroll:true});
+});
+$('cancel').onclick=function(){resetForm();say('')};
+$('betForm').onsubmit=function(e){
+  e.preventDefault();if(busy)return;busy=true;$('save').disabled=true;say('Saving…');
+  var name=$('name').value.trim(),was=editing;
+  call('save',{id:betId,name:name,date:$('date').value,time:$('time').value,lb:+$('lb').value,oz:+$('oz').value,len:+$('len').value,wager:$('wager').value.trim()}).then(function(r){
+    busy=false;$('save').disabled=false;
+    if(!r.ok){say(r.error,true);return}
+    S=r;resetForm();draw();say((was?'Bet changed for ':'Bet placed for ')+name+'. You can add another person from this phone.');
+  });
+};
+$('gateForm').onsubmit=function(e){e.preventDefault();code=$('code').value.trim();$('gateMsg').textContent='';open(true)};
+function open(typed){
+  return call('get').then(function(r){
+    if(r.ok){store('code',code);S=r;draw();return}
+    $('gate').hidden=false;if(code)$('code').value=code;
+    if(typed||code)$('gateMsg').textContent=r.error;
+  });
+}
+function refresh(){if(S&&!busy&&!preview&&!document.hidden)call('get').then(function(r){if(r.ok&&!busy){S=r;draw()}})}
+document.addEventListener('visibilitychange',refresh);setInterval(refresh,60000);
+$('share').onclick=function(){
+  var link=location.href.split('#')[0]+(code?'#'+encodeURIComponent(code):'');
+  var done=function(){$('shareMsg').textContent='Invite link copied. It opens the pool without typing the passcode.'};
+  if(navigator.share)navigator.share({title:S.title,text:'It’s a boy! Place your bet on when he arrives:',url:link}).catch(function(){});
+  else if(navigator.clipboard)navigator.clipboard.writeText(link).then(done,function(){prompt('Copy this link',link)});
+  else prompt('Copy this link',link);
+};
+$('preview').hidden=!preview;
+var h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
+if(h)history.replaceState(null,'',location.pathname+location.search);
+code=h||load('code');
+if(preview||code)open(false);else $('gate').hidden=false;
+})();
+</script>
+</body>
+</html>
